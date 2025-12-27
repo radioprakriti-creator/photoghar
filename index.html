@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="फोटो घर - नेपाली फोटो संग्रहालय, पारिवारिक फोटो, धार्मिक तथा सांस्कृतिक फोटो, व्यक्तिगत फोटो">
+    <meta name="keywords" content="फोटो घर, नेपाली फोटो, पारिवारिक फोटो, धार्मिक फोटो, सांस्कृतिक फोटो">
+    <title>फोटो घर - नेपाली फोटो संग्रहालय</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="Logo.png" alt="फोटो घर लोगो" class="logo">
+                <span class="brand-name">फोटो घर</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">गृहपृष्ठ</a></li>
+                <li><a href="#gallery" class="nav-link">ग्यालरी</a></li>
+                <li><a href="#about" class="nav-link">हाम्रो बारेमा</a></li>
+                <li><a href="#contact" class="nav-link">सम्पर्क</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="PHOTO.png" alt="प्रोफाइल फोटो" class="profile-photo">
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title">फोटो घरमा स्वागत छ</h1>
+                    <p class="hero-subtitle">तपाईंको डिजिटल फोटो संग्रहालय</p>
+                    <a href="#gallery" class="btn btn-primary">ग्यालरी हेर्नुहोस्</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">फोटो ग्यालरी</h2>
+            
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn" data-filter="all">सबै</button>
+                <button class="filter-btn" data-filter="personal">व्यक्तिगत फोटो</button>
+                <button class="filter-btn" data-filter="family">पारिवारिक फोटो</button>
+                <button class="filter-btn" data-filter="religious">धार्मिक तथा सांस्कृतिक</button>
+                <button class="filter-btn" data-filter="social">नातागोता तथा सामाजिक सम्बन्ध</button>
+                <button class="filter-btn" data-filter="socialwork">सामाजीक कार्य</button>
+            </div>
+
+            <!-- Personal Photos -->
+            <div class="gallery-category" data-category="personal">
+                <h3 class="category-title">व्यक्तिगत फोटो</h3>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="व्यक्तिगत फोटो/Alina.jpg" alt="Alina" onclick="openLightbox('व्यक्तिगत फोटो/Alina.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="व्यक्तिगत फोटो/opendra 1.jpg" alt="Opendra" onclick="openLightbox('व्यक्तिगत फोटो/opendra 1.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="व्यक्तिगत फोटो/opendra.png" alt="Opendra" onclick="openLightbox('व्यक्तिगत फोटो/opendra.png')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Family Photos -->
+            <div class="gallery-category" data-category="family">
+                <h3 class="category-title">पारिवारिक फोटो</h3>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="पारिवारिक फोटो/asian baset .jpg" alt="Asian Baset" onclick="openLightbox('पारिवारिक फोटो/asian baset .jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="पारिवारिक फोटो/buba ra ama .jpg" alt="Buba ra Ama" onclick="openLightbox('पारिवारिक फोटो/buba ra ama .jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="पारिवारिक फोटो/santan son and duthare .jpg" alt="Santan Son and Duthare" onclick="openLightbox('पारिवारिक फोटो/santan son and duthare .jpg')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Religious and Cultural Photos -->
+            <div class="gallery-category" data-category="religious">
+                <h3 class="category-title">धार्मिक तथा सांस्कृतिक</h3>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="धार्मिक तथा सांस्कृतिक/siva.jpg" alt="Siva" onclick="openLightbox('धार्मिक तथा सांस्कृतिक/siva.jpg')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Relations Photos -->
+            <div class="gallery-category" data-category="social">
+                <h3 class="category-title">नातागोता तथा सामाजिक सम्बन्ध</h3>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="नातागोता तथा सामाजिक सम्बन्ध/opendra.jpg" alt="Opendra" onclick="openLightbox('नातागोता तथा सामाजिक सम्बन्ध/opendra.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="नातागोता तथा सामाजिक सम्बन्ध/2632883c-81ec-4d98-a216-44455f0dd44b.jpeg" alt="Social Photo 1" onclick="openLightbox('नातागोता तथा सामाजिक सम्बन्ध/2632883c-81ec-4d98-a216-44455f0dd44b.jpeg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="नातागोता तथा सामाजिक सम्बन्ध/56085433-6279-4719-bf0a-8cd24eefed0a.jpeg" alt="Social Photo 2" onclick="openLightbox('नातागोता तथा सामाजिक सम्बन्ध/56085433-6279-4719-bf0a-8cd24eefed0a.jpeg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="नातागोता तथा सामाजिक सम्बन्ध/b9ad605a-af1d-4da1-be11-c7cb7f4b3158.jpeg" alt="Social Photo 3" onclick="openLightbox('नातागोता तथा सामाजिक सम्बन्ध/b9ad605a-af1d-4da1-be11-c7cb7f4b3158.jpeg')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Work Photos -->
+            <div class="gallery-category" data-category="socialwork">
+                <h3 class="category-title">सामाजीक कार्य</h3>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_133251.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_133251.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_134922.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_134922.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_134924.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_134924.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_134926.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_134926.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_134937.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_134937.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_134940.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_134940.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_142354.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_142354.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_142357.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_142357.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143625.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143625.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143633.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143633.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143645.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143645.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143647.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143647.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143650.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143650.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143740.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143740.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_143754.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_143754.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150029.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150029.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150038.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150038.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150041.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150041.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150045.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150045.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150505.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150505.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150507.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150507.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150511.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150511.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150520.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150520.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150522.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150522.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150708.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150708.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190620_150714.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190620_150714.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_062359.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_062359.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_062401.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_062401.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_062956.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_062956.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_063000.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_063000.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_063021.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_063021.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_063027.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_063027.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_065043.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_065043.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_065044.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_065044.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_065049.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_065049.jpg')">
+                    </div>
+                    <div class="photo-item">
+                        <img src="सामाजीक कार्य/IMG_20190702_065050.jpg" alt="सामाजीक कार्य" onclick="openLightbox('सामाजीक कार्य/IMG_20190702_065050.jpg')">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">हाम्रो बारेमा</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>फोटो घर एक डिजिटल फोटो संग्रहालय हो जहाँ तपाईंले आफ्ना महत्वपूर्ण क्षणहरू, पारिवारिक फोटोहरू, धार्मिक तथा सांस्कृतिक कार्यक्रमहरूको फोटोहरू र अन्य यादगार क्षणहरू संग्रह गर्न सक्नुहुन्छ।</p>
+                    <p>यो वेबसाइटले तपाईंको फोटोहरूलाई व्यवस्थित र सुरक्षित रूपमा राख्न मद्दत गर्छ।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">सम्पर्क</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h3>सम्पर्क जानकारी</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <strong>वेबसाइट:</strong>
+                                <span>फोटो घर</span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>इमेल:</strong>
+                                <a href="mailto:photo@ghar.com">photo@ghar.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <strong>सम्पर्क नम्बर:</strong>
+                                <a href="tel:9857822452">९८५७८२२४५२</a>
+                            </div>
+                            <div class="contact-item">
+                                <strong>ठेगाना:</strong>
+                                <span>तुलसीपुर – ५ दाङ</span>
+                            </div>
+                        </div>
+                        <div class="social-media">
+                            <h4>सामाजिक सञ्जाल</h4>
+                            <div class="social-links">
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link facebook">Facebook</a>
+                                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link youtube">YouTube</a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link instagram">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>सन्देश पठाउनुहोस्</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">नाम</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">इमेल</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">सन्देश</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">सन्देश पठाउनुहोस्</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; २०२४ फोटो घर। सर्वाधिकार सुरक्षित।</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-nav">
+            <button class="lightbox-btn prev-btn">&#10094;</button>
+            <button class="lightbox-btn next-btn">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
